@@ -107,8 +107,4 @@ Output của 5 file đã được kiểm tra độc lập bằng thư viện Sha
 
 ## Nhóm thực hiện
 
-[Tên nhóm, thành viên, khoa, trường]
-
-## Giấy phép
-
-[Chọn giấy phép, ví dụ MIT, hoặc xoá mục này]
+Absolute Newbees
